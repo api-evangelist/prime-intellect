@@ -1,4 +1,4 @@
-# Prime Intellect (prime-intellect)
+# Prime Intellect
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,219 +66,184 @@
 
 Prime Intellect is a San Francisco–based startup building an open and decentralized stack for developing and improving AI agents through reinforcement learning. The company combines a 50+ provider GPU compute marketplace (single-node and 1–256 GPU multi-node clusters across H100, H200, B200, and B300), a managed RL post-training service ("Lab") that fine-tunes Qwen3.5, Llama, NVIDIA Nemotron, and OpenAI gpt-oss base models against a 2,500+ environment library (the Environments Hub), secure remote Python sandboxes for agent code execution, OpenAI-compatible inference at api.pinference.ai with LoRA adapter deployments, and an evaluations service that runs against the same environments. Prime Intellect is also the publisher of INTELLECT-3 (100B+ MoE trained with RL), INTELLECT-2 (32B trained via distributed RL), and the SYNTHETIC-2 dataset of four million reasoning traces, and develops the open-source `verifiers` RL library and the `prime-rl` async RL training framework. Everything is exposed via a single bearer-token REST API at api.primeintellect.ai, a `prime` Python CLI/SDK (PyPI: `prime`, lightweight `prime-sandboxes`), and the OpenAI protocol on the inference plane.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/prime-intellect/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/prime-intellect/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · Reinforcement Learning · GPU Compute · Decentralized Compute · Foundation Models · Inference · Sandbox · Training · Environment · Evaluation · LoRA · Open Source
 
-## Scope
+## Prime Intellect on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for Prime Intellect is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prime-intellect/](https://apis.io/providers/prime-intellect/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (20)
 
-- AI
-- Artificial Intelligence
-- Reinforcement Learning
-- GPU Compute
-- Decentralized Compute
-- Foundation Models
-- Inference
-- Sandboxes
-- Training
-- Environments
-- Evaluations
-- LoRA
-- Open Source
-- Agents
+- [Prime Intellect Sandbox API](https://apis.io/apis/prime-intellect/prime-intellect-sandbox-api/) — Secure remote code-execution sandboxes for AI agents. Create and manage Python-3.11-slim-based sandboxes, expose ports for HTTP services running inside the…
+- [Prime Intellect Training API](https://apis.io/apis/prime-intellect/prime-intellect-training-api/) — Hosted reinforcement-learning post-training service ("Lab"). Launch dedicated training runs against a catalog of base models — Qwen3.5 (0.8B through…
+- [Prime Intellect Inference API](https://apis.io/apis/prime-intellect/prime-intellect-inference-api/) — OpenAI-compatible inference API for hosted frontier and open models served at api.pinference.ai. Supports streaming chat completions, the full set of OpenAI…
+- [Prime Intellect Admin Clusters API](https://apis.io/apis/prime-intellect/prime-intellect-admin-clusters-api/) — The admin-clusters API from Prime Intellect — 4 operation(s) for admin-clusters.
+- [Prime Intellect Admin Users API](https://apis.io/apis/prime-intellect/prime-intellect-admin-users-api/) — The admin-users API from Prime Intellect — 1 operation(s) for admin-users.
+- [Prime Intellect Availability API](https://apis.io/apis/prime-intellect/prime-intellect-availability-api/) — The Availability API from Prime Intellect — 7 operation(s) for availability.
+- [Prime Intellect Billing API](https://apis.io/apis/prime-intellect/prime-intellect-billing-api/) — The Billing API from Prime Intellect — 2 operation(s) for billing.
+- [Prime Intellect Disks API](https://apis.io/apis/prime-intellect/prime-intellect-disks-api/) — The Disks API from Prime Intellect — 2 operation(s) for disks.
+- [Prime Intellect Evals API](https://apis.io/apis/prime-intellect/prime-intellect-evals-api/) — The evals API from Prime Intellect — 5 operation(s) for evals.
+- [Prime Intellect Feedback API](https://apis.io/apis/prime-intellect/prime-intellect-feedback-api/) — The Feedback API from Prime Intellect — 1 operation(s) for feedback.
+- [Prime Intellect FRP Plugin API](https://apis.io/apis/prime-intellect/prime-intellect-frp-plugin-api/) — The FRP Plugin API from Prime Intellect — 1 operation(s) for frp plugin.
+- [Prime Intellect Hosted Evaluations API](https://apis.io/apis/prime-intellect/prime-intellect-hosted-evaluations-api/) — The hosted-evaluations API from Prime Intellect — 4 operation(s) for hosted-evaluations.
+- [Prime Intellect Images API](https://apis.io/apis/prime-intellect/prime-intellect-images-api/) — The Images API from Prime Intellect — 7 operation(s) for images.
+- [Prime Intellect Pods API](https://apis.io/apis/prime-intellect/prime-intellect-pods-api/) — The Pods API from Prime Intellect — 5 operation(s) for pods.
+- [Prime Intellect Secrets API](https://apis.io/apis/prime-intellect/prime-intellect-secrets-api/) — The Secrets API from Prime Intellect — 2 operation(s) for secrets.
+- [Prime Intellect SSH Keys API](https://apis.io/apis/prime-intellect/prime-intellect-ssh-keys-api/) — The SSH Keys API from Prime Intellect — 2 operation(s) for ssh keys.
+- [Prime Intellect Teams API](https://apis.io/apis/prime-intellect/prime-intellect-teams-api/) — The teams API from Prime Intellect — 1 operation(s) for teams.
+- [Prime Intellect Template API](https://apis.io/apis/prime-intellect/prime-intellect-template-api/) — The Template API from Prime Intellect — 2 operation(s) for template.
+- [Prime Intellect Tunnel API](https://apis.io/apis/prime-intellect/prime-intellect-tunnel-api/) — The Tunnel API from Prime Intellect — 2 operation(s) for tunnel.
+- [Prime Intellect User API](https://apis.io/apis/prime-intellect/prime-intellect-user-api/) — The user API from Prime Intellect — 3 operation(s) for user.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Prime Intellect Compute API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Programmatic access to the Prime Intellect compute marketplace. Query GPU availability across 50+ providers, provision and manage on-demand or multi-node GPU pods (1-256 GPUs across H100, H200, B200, B300, A100), attach persistent network disks, and manage SSH keys for pod access. Backs the `prime pods`, `prime availability`, and `prime disks` CLI commands.
+- [Prime Intellect Agentic Access](https://apis.io/agentic-access/prime-intellect/prime-intellect-agentic-access/)
 
-- **Human URL:** [https://docs.primeintellect.ai/api-reference/managing-pods](https://docs.primeintellect.ai/api-reference/managing-pods)
-- **Base URL:** `https://api.primeintellect.ai`
+#### JSON Schema (4)
 
-#### Tags
+The data models the API reads and writes.
 
-- GPU Compute
-- Marketplace
-- Pods
-- Disks
-- SSH Keys
-- Availability
+- [Prime Intellect Evaluation](https://apis.io/schemas/prime-intellect/prime-intellect-evaluation/)
+- [Prime Intellect Pod](https://apis.io/schemas/prime-intellect/prime-intellect-pod/)
+- [Prime Intellect Sandbox](https://apis.io/schemas/prime-intellect/prime-intellect-sandbox/)
+- [Prime Intellect Training Run](https://apis.io/schemas/prime-intellect/prime-intellect-training-run/)
 
-#### Properties
+#### JSON-LD (1)
 
-- [Documentation](https://docs.primeintellect.ai/api-reference/introduction)
-- [Documentation](https://docs.primeintellect.ai/api-reference/managing-pods)
-- [Documentation](https://docs.primeintellect.ai/api-reference/managing-disks)
-- [Documentation](https://docs.primeintellect.ai/api-reference/check-gpu-availability)
-- [OpenAPI](openapi/prime-intellect-compute-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-compute-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-compute-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/prime-intellect-pod-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/prime-intellect-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+Linked-data contexts for the provider's vocabulary.
 
-### Prime Intellect Sandbox API
+- [Prime Intellect Context](https://apis.io/jsonld/prime-intellect/prime-intellect-context/)
 
-Secure remote code-execution sandboxes for AI agents. Create and manage Python-3.11-slim-based sandboxes, expose ports for HTTP services running inside the sandbox, open SSH sessions, pull rich error context for failures, and provision reverse tunnels back into a sandbox from an external network. Available as a lightweight `prime-sandboxes` Python package (~50KB) in addition to the full `prime` CLI/SDK.
+#### Collections (43)
 
-- **Human URL:** [https://docs.primeintellect.ai/sandboxes/overview](https://docs.primeintellect.ai/sandboxes/overview)
-- **Base URL:** `https://api.primeintellect.ai`
+Postman and Open Collection request collections.
 
-#### Tags
+- [Prime Intellect Compute admin-clusters API](https://apis.io/collections/prime-intellect/open-prime-intellect-admin-clusters-api/)
+- [Prime Intellect Compute admin-clusters admin-users API](https://apis.io/collections/prime-intellect/open-prime-intellect-admin-users-api/)
+- [Prime Intellect Compute admin-clusters Availability API](https://apis.io/collections/prime-intellect/open-prime-intellect-availability-api/)
+- [Prime Intellect Compute admin-clusters Billing API](https://apis.io/collections/prime-intellect/open-prime-intellect-billing-api/)
+- [Prime Intellect Compute API](https://apis.io/collections/prime-intellect/open-prime-intellect-compute-api/)
+- [Prime Intellect Compute admin-clusters Disks API](https://apis.io/collections/prime-intellect/open-prime-intellect-disks-api/)
+- [Prime Intellect Compute admin-clusters evals API](https://apis.io/collections/prime-intellect/open-prime-intellect-evals-api/)
+- [Prime Intellect Evaluations API](https://apis.io/collections/prime-intellect/open-prime-intellect-evaluations-api/)
+- [Prime Intellect Compute admin-clusters Feedback API](https://apis.io/collections/prime-intellect/open-prime-intellect-feedback-api/)
+- [Prime Intellect Compute admin-clusters FRP Plugin API](https://apis.io/collections/prime-intellect/open-prime-intellect-frp-plugin-api/)
+- [Prime Intellect Compute admin-clusters hosted-evaluations API](https://apis.io/collections/prime-intellect/open-prime-intellect-hosted-evaluations-api/)
+- [Prime Intellect Compute admin-clusters Images API](https://apis.io/collections/prime-intellect/open-prime-intellect-images-api/)
+- [Prime Intellect Compute admin-clusters Inference API](https://apis.io/collections/prime-intellect/open-prime-intellect-inference-api/)
+- [Prime Intellect Platform API](https://apis.io/collections/prime-intellect/open-prime-intellect-platform-api/)
+- [Prime Intellect Compute admin-clusters Pods API](https://apis.io/collections/prime-intellect/open-prime-intellect-pods-api/)
+- [Prime Intellect Compute admin-clusters Sandbox API](https://apis.io/collections/prime-intellect/open-prime-intellect-sandbox-api/)
+- [Prime Intellect Compute admin-clusters Secrets API](https://apis.io/collections/prime-intellect/open-prime-intellect-secrets-api/)
+- [Prime Intellect Compute admin-clusters SSH Keys API](https://apis.io/collections/prime-intellect/open-prime-intellect-ssh-keys-api/)
+- [Prime Intellect Compute admin-clusters teams API](https://apis.io/collections/prime-intellect/open-prime-intellect-teams-api/)
+- [Prime Intellect Compute admin-clusters Template API](https://apis.io/collections/prime-intellect/open-prime-intellect-template-api/)
+- [Prime Intellect Compute admin-clusters training API](https://apis.io/collections/prime-intellect/open-prime-intellect-training-api/)
+- [Prime Intellect Compute admin-clusters Tunnel API](https://apis.io/collections/prime-intellect/open-prime-intellect-tunnel-api/)
+- [Prime Intellect Compute admin-clusters user API](https://apis.io/collections/prime-intellect/open-prime-intellect-user-api/)
+- [Prime Intellect Compute admin-clusters API](https://apis.io/collections/prime-intellect/postman-prime-intellect-admin-clusters-api/)
+- [Prime Intellect Compute admin-clusters admin-users API](https://apis.io/collections/prime-intellect/postman-prime-intellect-admin-users-api/)
+- …and 18 more published on APIs.io
 
-- Sandbox
-- Code Execution
-- Agents
-- Tunnels
+#### Governance rules (1)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://docs.primeintellect.ai/sandboxes/overview)
-- [Documentation](https://docs.primeintellect.ai/sandboxes/sdk)
-- [Documentation](https://docs.primeintellect.ai/sandboxes/cli)
-- [Documentation](https://docs.primeintellect.ai/sandboxes/tunnel)
-- [OpenAPI](openapi/prime-intellect-sandbox-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-sandbox-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-sandbox-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/prime-intellect-sandbox-schema.json) — [JSON Schema](https://json-schema.org/specification)
+- [Prime Intellect — jsonschema rules](https://apis.io/rules/prime-intellect/prime-intellect-jsonschema-spectral-rules/)
 
-### Prime Intellect Training API
+#### Security (3)
 
-Hosted reinforcement-learning post-training service ("Lab"). Launch dedicated training runs against a catalog of base models — Qwen3.5 (0.8B through 397B-A17B), Llama 1B/3B Instruct, NVIDIA Nemotron 30B/120B, OpenAI gpt-oss 20B/120B — drive them with environments from the Environments Hub, and retrieve token-level usage + USD cost per run from the billing endpoints. Pricing is per-million-token across separate input, output, and training meters.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://docs.primeintellect.ai/hosted-training/what-is-lab](https://docs.primeintellect.ai/hosted-training/what-is-lab)
-- **Base URL:** `https://api.primeintellect.ai`
+- [Prime Intellect Authentication](https://apis.io/security/prime-intellect/prime-intellect-authentication/)
+- [Prime Intellect Domain Security](https://apis.io/security/prime-intellect/prime-intellect-domain-security/)
+- [Prime Intellect Vulnerability Disclosure](https://apis.io/security/prime-intellect/prime-intellect-vulnerability-disclosure/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Reinforcement Learning
-- Training
-- Fine-Tuning
-- Foundation Models
-- Billing
+Published plans, tiers and prices.
 
-#### Properties
+- [Prime Intellect Plans Pricing](https://apis.io/plans/prime-intellect/prime-intellect-plans-pricing/)
 
-- [Documentation](https://docs.primeintellect.ai/hosted-training/what-is-lab)
-- [Documentation](https://docs.primeintellect.ai/hosted-training/getting-started)
-- [Documentation](https://docs.primeintellect.ai/hosted-training/end-to-end-run)
-- [Pricing](https://docs.primeintellect.ai/hosted-training/models-and-pricing)
-- [OpenAPI](openapi/prime-intellect-training-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-training-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-training-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/prime-intellect-training-run-schema.json) — [JSON Schema](https://json-schema.org/specification)
+#### Rate limits (1)
 
-### Prime Intellect Evaluations API
+Published request limits.
 
-Create, manage, and submit samples to evaluations against the Prime Intellect Environments Hub (2,500+ RL environments). Supports both client-driven evaluations (push samples, finalize, retrieve) and fully hosted evaluations executed by Prime Intellect with logs, cancellation, and selectable inference models. Backs `prime eval` CLI commands.
+- [Prime Intellect Rate Limits](https://apis.io/rate-limits/prime-intellect/prime-intellect-rate-limits/)
 
-- **Human URL:** [https://docs.primeintellect.ai/tutorials-environments/hosted-evaluations](https://docs.primeintellect.ai/tutorials-environments/hosted-evaluations)
-- **Base URL:** `https://api.primeintellect.ai`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Evaluations
-- Benchmarks
-- Reinforcement Learning
-- Environments
+- [Prime Intellect Finops](https://apis.io/finops/prime-intellect/prime-intellect-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://docs.primeintellect.ai/tutorials-environments/environments)
-- [Documentation](https://docs.primeintellect.ai/tutorials-environments/evaluating)
-- [Documentation](https://docs.primeintellect.ai/tutorials-environments/hosted-evaluations)
-- [OpenAPI](openapi/prime-intellect-evaluations-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-evaluations-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-evaluations-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/prime-intellect-evaluation-schema.json) — [JSON Schema](https://json-schema.org/specification)
-
-### Prime Intellect Inference API
-
-OpenAI-compatible inference API for hosted frontier and open models served at api.pinference.ai. Supports streaming chat completions, the full set of OpenAI parameters (temperature, top_p, max_tokens, logprobs), and returns a `usage` object with input/output token counts and USD cost on every response. LoRA adapters can be served alongside base models via 1-click deployments.
-
-- **Human URL:** [https://docs.primeintellect.ai/inference/overview](https://docs.primeintellect.ai/inference/overview)
-- **Base URL:** `https://api.pinference.ai/api/v1`
-
-#### Tags
-
-- Inference
-- OpenAI Compatible
-- Foundation Models
-- LLM
-
-#### Properties
-
-- [Documentation](https://docs.primeintellect.ai/inference/overview)
-- [Documentation](https://docs.primeintellect.ai/inference/usage)
-- [Documentation](https://docs.primeintellect.ai/inference/adapter-deployments)
-- [OpenAPI](openapi/prime-intellect-inference-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-inference-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-inference-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Prime Intellect Platform API
-
-Account, team, secrets, image, and cluster administration. Whoami and team membership, secret CRUD for use inside pods and sandboxes, Docker image builds with public/private visibility, registry credential checks, FRP plugin validation, and admin-only cluster + node-log endpoints.
-
-- **Human URL:** [https://docs.primeintellect.ai/api-reference/teams](https://docs.primeintellect.ai/api-reference/teams)
-- **Base URL:** `https://api.primeintellect.ai`
-
-#### Tags
-
-- Account
-- Teams
-- Secrets
-- Images
-- Administration
-
-#### Properties
-
-- [Documentation](https://docs.primeintellect.ai/api-reference/teams)
-- [Authentication](https://docs.primeintellect.ai/api-reference/api-keys)
-- [OpenAPI](openapi/prime-intellect-platform-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/prime-intellect-platform-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/prime-intellect-platform-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.primeintellect.ai)
 - [Documentation](https://docs.primeintellect.ai)
-- [Portal](https://app.primeintellect.ai)
-- [API Reference](https://docs.primeintellect.ai/api-reference/introduction)
-- [OpenAPI](https://api.primeintellect.ai/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Authentication](https://docs.primeintellect.ai/api-reference/api-keys)
-- [C L I](https://docs.primeintellect.ai/cli-reference/introduction)
-- [SDK](https://github.com/PrimeIntellect-ai/prime)
-- [SDK](https://pypi.org/project/prime/)
-- [SDK](https://pypi.org/project/prime-sandboxes/)
-- [Open Source](https://github.com/PrimeIntellect-ai/verifiers)
-- [Open Source](https://github.com/PrimeIntellect-ai/prime-rl)
-- [Open Source](https://github.com/PrimeIntellect-ai/renderers)
-- [Open Source](https://github.com/PrimeIntellect-ai/research-environments)
-- [Open Source](https://github.com/PrimeIntellect-ai/community-environments)
-- [Git Hub](https://github.com/PrimeIntellect-ai)
-- [Hugging Face](https://huggingface.co/PrimeIntellect)
-- [Blog](https://www.primeintellect.ai/blog)
+- [API reference](https://docs.primeintellect.ai/api-reference/introduction)
 - [Pricing](https://docs.primeintellect.ai/hosted-training/models-and-pricing)
-- [Plans](plans/prime-intellect-plans-pricing.yml)
-- [Rate Limits](rate-limits/prime-intellect-rate-limits.yml)
-- [Fin Ops](finops/prime-intellect-finops.yml)
-- [Discord](https://discord.gg/primeintellect)
-- [Twitter](https://x.com/PrimeIntellect)
-- [LinkedIn](https://www.linkedin.com/company/primeintellect-ai)
-- [Events](https://luma.com/primeintellect)
-- [Careers](https://jobs.ashbyhq.com/PrimeIntellect)
-- [Contact](https://www.primeintellect.ai/contact)
+- [Blog](https://www.primeintellect.ai/blog)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 53.9** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 63.8 |
+| Contract governance | 9.8 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 70.2 |
+| Access clarity | 50.0 |
+
+**Agent readiness 35.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 20.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/prime-intellect/](https://apis.io/providers/prime-intellect/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Prime Intellect: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/prime-intellect/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
