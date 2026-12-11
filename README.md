@@ -72,7 +72,7 @@ Prime Intellect is a San Francisco–based startup building an open and decentra
 
 Everything profiled for Prime Intellect is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prime-intellect/](https://apis.io/providers/prime-intellect/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (28)
 
 - [Prime Intellect Sandbox API](https://apis.io/apis/prime-intellect/prime-intellect-sandbox-api/) — Secure remote code-execution sandboxes for AI agents. Create and manage Python-3.11-slim-based sandboxes, expose ports for HTTP services running inside the…
 - [Prime Intellect Training API](https://apis.io/apis/prime-intellect/prime-intellect-training-api/) — Hosted reinforcement-learning post-training service ("Lab"). Launch dedicated training runs against a catalog of base models — Qwen3.5 (0.8B through…
@@ -94,6 +94,14 @@ Everything profiled for Prime Intellect is published on APIs.io rather than in t
 - [Prime Intellect Template API](https://apis.io/apis/prime-intellect/prime-intellect-template-api/) — The Template API from Prime Intellect — 2 operation(s) for template.
 - [Prime Intellect Tunnel API](https://apis.io/apis/prime-intellect/prime-intellect-tunnel-api/) — The Tunnel API from Prime Intellect — 2 operation(s) for tunnel.
 - [Prime Intellect User API](https://apis.io/apis/prime-intellect/prime-intellect-user-api/) — The user API from Prime Intellect — 3 operation(s) for user.
+- [Prime Intellect API Keys API](https://apis.io/apis/prime-intellect/prime-intellect-api-keys-api/) — The API Keys API from Prime Intellect, for api keys.
+- [Prime Intellect Clusters API](https://apis.io/apis/prime-intellect/prime-intellect-clusters-api/) — The clusters API from Prime Intellect, for clusters.
+- [Prime Intellect Factory API](https://apis.io/apis/prime-intellect/prime-intellect-factory-api/) — The factory API from Prime Intellect, for factory.
+- [Prime Intellect Factory K8s Pools API](https://apis.io/apis/prime-intellect/prime-intellect-factory-k8s-pools-api/) — The factory-k8s-pools API from Prime Intellect, for factory-k8s-pools.
+- [Prime Intellect Hub API](https://apis.io/apis/prime-intellect/prime-intellect-hub-api/) — The Hub API from Prime Intellect, for hub.
+- [Prime Intellect Metrics API](https://apis.io/apis/prime-intellect/prime-intellect-metrics-api/) — The metrics API from Prime Intellect, for metrics.
+- [Prime Intellect Recipes API](https://apis.io/apis/prime-intellect/prime-intellect-recipes-api/) — The Recipes API from Prime Intellect, for recipes.
+- [Prime Intellect Slurm Clusters API](https://apis.io/apis/prime-intellect/prime-intellect-slurm-clusters-api/) — The slurm-clusters API from Prime Intellect, for slurm-clusters.
 
 ### Published properties
 
@@ -105,11 +113,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prime Intellect Agentic Access](https://apis.io/agentic-access/prime-intellect/prime-intellect-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [ChatCompletionRequest](https://apis.io/schemas/prime-intellect/prime-intellect-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/prime-intellect/prime-intellect-chat-completion-response/)
 - [Prime Intellect Evaluation](https://apis.io/schemas/prime-intellect/prime-intellect-evaluation/)
+- [ModelList](https://apis.io/schemas/prime-intellect/prime-intellect-model-list/)
 - [Prime Intellect Pod](https://apis.io/schemas/prime-intellect/prime-intellect-pod/)
 - [Prime Intellect Sandbox](https://apis.io/schemas/prime-intellect/prime-intellect-sandbox/)
 - [Prime Intellect Training Run](https://apis.io/schemas/prime-intellect/prime-intellect-training-run/)
@@ -151,18 +162,20 @@ Postman and Open Collection request collections.
 - [Prime Intellect Compute admin-clusters admin-users API](https://apis.io/collections/prime-intellect/postman-prime-intellect-admin-users-api/)
 - …and 18 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Prime Intellect — jsonschema rules](https://apis.io/rules/prime-intellect/prime-intellect-jsonschema-spectral-rules/)
+- [Prime Intellect API Rules](https://apis.io/rules/prime-intellect/prime-intellect-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Prime Intellect Authentication](https://apis.io/security/prime-intellect/prime-intellect-authentication/)
 - [Prime Intellect Domain Security](https://apis.io/security/prime-intellect/prime-intellect-domain-security/)
+- [Prime Intellect Trust Center](https://apis.io/security/prime-intellect/prime-intellect-trust-center/)
 - [Prime Intellect Vulnerability Disclosure](https://apis.io/security/prime-intellect/prime-intellect-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
@@ -189,24 +202,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.primeintellect.ai)
 - [Documentation](https://docs.primeintellect.ai)
+- [Getting started](https://docs.primeintellect.ai/hosted-training/getting-started)
 - [API reference](https://docs.primeintellect.ai/api-reference/introduction)
 - [Pricing](https://docs.primeintellect.ai/hosted-training/models-and-pricing)
+- [Changelog](https://www.primeintellect.ai/changelog)
 - [Blog](https://www.primeintellect.ai/blog)
+- [Security](https://www.primeintellect.ai/security)
+- [Compliance](https://trust.primeintellect.ai/)
+- [Terms of service](https://www.primeintellect.ai/terms-of-service)
+- [Privacy policy](https://www.primeintellect.ai/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 53.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 63.8 |
+| Discoverability | 78.6 |
+| Contract quality | 68.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 23.7 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 70.2 |
-| Access clarity | 50.0 |
+| Access clarity | 40.4 |
 
-**Agent readiness 35.6** — agent-ready
+**Agent readiness 37.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,7 +236,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -231,6 +250,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.9** — AI & Biometrics
 
