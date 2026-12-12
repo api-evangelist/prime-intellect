@@ -86,14 +86,10 @@ Everything profiled for Prime Intellect is published on APIs.io rather than in t
 - [Prime Intellect Feedback API](https://apis.io/apis/prime-intellect/prime-intellect-feedback-api/) — The Feedback API from Prime Intellect — 1 operation(s) for feedback.
 - [Prime Intellect FRP Plugin API](https://apis.io/apis/prime-intellect/prime-intellect-frp-plugin-api/) — The FRP Plugin API from Prime Intellect — 1 operation(s) for frp plugin.
 - [Prime Intellect Hosted Evaluations API](https://apis.io/apis/prime-intellect/prime-intellect-hosted-evaluations-api/) — The hosted-evaluations API from Prime Intellect — 4 operation(s) for hosted-evaluations.
-- [Prime Intellect Images API](https://apis.io/apis/prime-intellect/prime-intellect-images-api/) — The Images API from Prime Intellect — 7 operation(s) for images.
 - [Prime Intellect Pods API](https://apis.io/apis/prime-intellect/prime-intellect-pods-api/) — The Pods API from Prime Intellect — 5 operation(s) for pods.
-- [Prime Intellect Secrets API](https://apis.io/apis/prime-intellect/prime-intellect-secrets-api/) — The Secrets API from Prime Intellect — 2 operation(s) for secrets.
 - [Prime Intellect SSH Keys API](https://apis.io/apis/prime-intellect/prime-intellect-ssh-keys-api/) — The SSH Keys API from Prime Intellect — 2 operation(s) for ssh keys.
-- [Prime Intellect Teams API](https://apis.io/apis/prime-intellect/prime-intellect-teams-api/) — The teams API from Prime Intellect — 1 operation(s) for teams.
 - [Prime Intellect Template API](https://apis.io/apis/prime-intellect/prime-intellect-template-api/) — The Template API from Prime Intellect — 2 operation(s) for template.
 - [Prime Intellect Tunnel API](https://apis.io/apis/prime-intellect/prime-intellect-tunnel-api/) — The Tunnel API from Prime Intellect — 2 operation(s) for tunnel.
-- [Prime Intellect User API](https://apis.io/apis/prime-intellect/prime-intellect-user-api/) — The user API from Prime Intellect — 3 operation(s) for user.
 - [Prime Intellect API Keys API](https://apis.io/apis/prime-intellect/prime-intellect-api-keys-api/) — The API Keys API from Prime Intellect, for api keys.
 - [Prime Intellect Clusters API](https://apis.io/apis/prime-intellect/prime-intellect-clusters-api/) — The clusters API from Prime Intellect, for clusters.
 - [Prime Intellect Factory API](https://apis.io/apis/prime-intellect/prime-intellect-factory-api/) — The factory API from Prime Intellect, for factory.
@@ -102,6 +98,10 @@ Everything profiled for Prime Intellect is published on APIs.io rather than in t
 - [Prime Intellect Metrics API](https://apis.io/apis/prime-intellect/prime-intellect-metrics-api/) — The metrics API from Prime Intellect, for metrics.
 - [Prime Intellect Recipes API](https://apis.io/apis/prime-intellect/prime-intellect-recipes-api/) — The Recipes API from Prime Intellect, for recipes.
 - [Prime Intellect Slurm Clusters API](https://apis.io/apis/prime-intellect/prime-intellect-slurm-clusters-api/) — The slurm-clusters API from Prime Intellect, for slurm-clusters.
+- [Prime Intellect Images API](https://apis.io/apis/prime-intellect/prime-intellect-images-api/) — The Images API from Prime Intellect, for images.
+- [Prime Intellect Secrets API](https://apis.io/apis/prime-intellect/prime-intellect-secrets-api/) — The Secrets API from Prime Intellect, for secrets.
+- [Prime Intellect Teams API](https://apis.io/apis/prime-intellect/prime-intellect-teams-api/) — The Teams API from Prime Intellect, for teams.
+- [Prime Intellect User API](https://apis.io/apis/prime-intellect/prime-intellect-user-api/) — The User API from Prime Intellect, for user.
 
 ### Published properties
 
@@ -113,17 +113,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prime Intellect Agentic Access](https://apis.io/agentic-access/prime-intellect/prime-intellect-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (32)
 
 The data models the API reads and writes.
 
+- [AddMemberRequest](https://apis.io/schemas/prime-intellect/prime-intellect-add-member-request/)
+- [AddPoolMembersRequest](https://apis.io/schemas/prime-intellect/prime-intellect-add-pool-members-request/)
+- [Body_request_cluster_node_reboot_api_v1_model_factory_clusters__cluster_id__nodes__node_name__reboot_post](https://apis.io/schemas/prime-intellect/prime-intellect-body-request-cluster-node-reboot-api-v1-model-factory-clusters-cluster-id-nodes-node-name-reboot-post/)
 - [ChatCompletionRequest](https://apis.io/schemas/prime-intellect/prime-intellect-chat-completion-request/)
 - [ChatCompletionResponse](https://apis.io/schemas/prime-intellect/prime-intellect-chat-completion-response/)
+- [ClusterMemberResponse](https://apis.io/schemas/prime-intellect/prime-intellect-cluster-member-response/)
+- [ClusterNodeMetricsResponse](https://apis.io/schemas/prime-intellect/prime-intellect-cluster-node-metrics-response/)
+- [DeployClusterRequest](https://apis.io/schemas/prime-intellect/prime-intellect-deploy-cluster-request/)
 - [Prime Intellect Evaluation](https://apis.io/schemas/prime-intellect/prime-intellect-evaluation/)
+- [ExecCredential](https://apis.io/schemas/prime-intellect/prime-intellect-exec-credential/)
+- [FactoryNodesResponse](https://apis.io/schemas/prime-intellect/prime-intellect-factory-nodes-response/)
+- [FactoryStatusResponse](https://apis.io/schemas/prime-intellect/prime-intellect-factory-status-response/)
+- [FactoryUtilizationResponse](https://apis.io/schemas/prime-intellect/prime-intellect-factory-utilization-response/)
+- [FactoryWorkloadsResponse](https://apis.io/schemas/prime-intellect/prime-intellect-factory-workloads-response/)
+- [GenericPaginationResponse[List[APITokenConfig]]](https://apis.io/schemas/prime-intellect/prime-intellect-generic-pagination-response-list-apitoken-config/)
+- [MetricsAccepted](https://apis.io/schemas/prime-intellect/prime-intellect-metrics-accepted/)
 - [ModelList](https://apis.io/schemas/prime-intellect/prime-intellect-model-list/)
+- [PackageDetail](https://apis.io/schemas/prime-intellect/prime-intellect-package-detail/)
+- [PackageResolution](https://apis.io/schemas/prime-intellect/prime-intellect-package-resolution/)
 - [Prime Intellect Pod](https://apis.io/schemas/prime-intellect/prime-intellect-pod/)
-- [Prime Intellect Sandbox](https://apis.io/schemas/prime-intellect/prime-intellect-sandbox/)
-- [Prime Intellect Training Run](https://apis.io/schemas/prime-intellect/prime-intellect-training-run/)
+- [PublicTailscaleCredential](https://apis.io/schemas/prime-intellect/prime-intellect-public-tailscale-credential/)
+- [ReleaseCreate](https://apis.io/schemas/prime-intellect/prime-intellect-release-create/)
+- [ReleaseDetail](https://apis.io/schemas/prime-intellect/prime-intellect-release-detail/)
+- [ReserveK8sPoolRequest](https://apis.io/schemas/prime-intellect/prime-intellect-reserve-k8s-pool-request/)
+- [ResizeClusterRequest](https://apis.io/schemas/prime-intellect/prime-intellect-resize-cluster-request/)
+- …and 7 more published on APIs.io
 
 #### JSON-LD (1)
 
